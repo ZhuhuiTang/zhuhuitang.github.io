@@ -81,6 +81,89 @@ export default function ResearchPage() {
 
       <section
         className="research-perspective-section research-perspective-background-section"
+        aria-labelledby="research-philosophy-title"
+      >
+        <header className="research-perspective-section-heading space-y-2">
+          <p className="projects-page-eyebrow">RESEARCH PHILOSOPHY</p>
+          <h2 id="research-philosophy-title">
+            Beyond Tracking: Understanding Before Action
+          </h2>
+        </header>
+
+        <div className="research-perspective-story-copy">
+          <p>
+            Wearable technologies are making it easier than ever to collect
+            information about our bodies. Yet having more data does not
+            necessarily mean understanding our health better.
+          </p>
+          <p>
+            I believe the real promise of human-centered health AI lies not
+            only in measuring or predicting health states, but in{" "}
+            <strong>
+              helping people make sense of their own physiological signals
+            </strong>
+            —in relation to their personal experiences, everyday context, and
+            the uncertainty behind those measurements.
+          </p>
+          <p>
+            To me, understanding should come before action. Rather than simply
+            telling people what to do, I hope to explore how health AI can help
+            them <strong>interpret, question, and reflect on their data</strong>,
+            make informed choices, and gradually develop a deeper awareness of
+            their own health.
+          </p>
+        </div>
+
+        <figure className="research-perspective-framework">
+          <div className="research-perspective-framework-image">
+            <a
+              href="/assets/research-understanding-before-action.png"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="View the Understanding Before Action framework at full size"
+            >
+              <img
+                src="/assets/research-understanding-before-action.png"
+                alt="Understanding Before Action framework linking Sensing, Understanding, Action, and Reflection in a continuous learning cycle."
+                width="2172"
+                height="724"
+                loading="lazy"
+                decoding="async"
+              />
+            </a>
+          </div>
+        </figure>
+
+        <div className="research-perspective-exploration">
+          <h3>The Question That Drives Me</h3>
+          <div className="research-perspective-story-copy">
+            <p>
+              <strong>
+                How can we move from simply tracking health data to helping
+                people truly understand and act on it?
+              </strong>
+            </p>
+            <p>
+              I am particularly interested in how physiological sensing,
+              self-reported experiences, and interactive explanations can work
+              together to support a continuous process of{" "}
+              <strong>
+                understanding, informed action, reflection, and learning
+              </strong>
+              .
+            </p>
+            <p>
+              My long-term goal is to help people become more informed and active
+              participants in their own health, while recognizing the value of
+              clinical expertise and the limits of what personal health data can
+              tell us.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section
+        className="research-perspective-section research-perspective-background-section"
         aria-labelledby="research-background-title"
       >
         <header className="research-perspective-section-heading">
