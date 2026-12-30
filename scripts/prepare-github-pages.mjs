@@ -59,6 +59,10 @@ for (const [key,path] of Object.entries(routes)){
     await save(path, await readFile(join(src, "multimodal-sensing.html"), "utf8"))
     continue
   }
+  if (key === "voice-screen") {
+    await save(path, await readFile(join(src, "formentry-project.html"), "utf8"))
+    continue
+  }
   const content=pages[key]
   if(!content) throw new Error("No content for "+path)
   const title=content.match(/<h1[^>]*>(.*?)<\/h1>/s)?.[1].replace(/<[^>]+>/g,'').trim()
