@@ -54,6 +54,11 @@ async function save(folder, html) {
   await writeFile(join(dir,"index.html"),html)
 }
 for (const [key,path] of Object.entries(routes)){
+  // Keep the original Portfolio URL for the standalone bilingual project page.
+  if (key === "sensing-screen") {
+    await save(path, await readFile(join(src, "multimodal-sensing.html"), "utf8"))
+    continue
+  }
   const content=pages[key]
   if(!content) throw new Error("No content for "+path)
   const title=content.match(/<h1[^>]*>(.*?)<\/h1>/s)?.[1].replace(/<[^>]+>/g,'').trim()
